@@ -9,6 +9,9 @@ body {
   background: #fff;
   line-height: 1.6;
 }
+html{
+  scroll-behavior: smooth;
+}
 
 .nav {
   background: #1a237e;
@@ -413,3 +416,4 @@ footer {
     font-size: 14px;
   }
 }
+
